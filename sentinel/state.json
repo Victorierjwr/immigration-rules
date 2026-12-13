@@ -4,7 +4,7 @@
     "ircc_ee_rounds": {
       "consecutive_failures": 0,
       "last_error": "ConnectionError: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))",
-      "last_checked": "2026-12-13T05:08:54+00:00",
+      "last_checked": "2026-12-13T08:59:19+00:00",
       "content_chars": 3496,
       "degraded": false,
       "last_hash": "sha256:c2d1fc04689f6ae062544b2eb34242493fc02f96e44a64cc850564da77959785",
@@ -12,7 +12,7 @@
       "open_issue": 5
     },
     "isa_japan": {
-      "last_checked": "2026-12-13T05:08:55+00:00",
+      "last_checked": "2026-12-13T08:59:19+00:00",
       "content_chars": 2913,
       "consecutive_failures": 0,
       "degraded": false,
@@ -21,7 +21,7 @@
       "open_issue": 1
     },
     "ircc_changes": {
-      "last_checked": "2026-12-13T05:08:54+00:00",
+      "last_checked": "2026-12-13T08:59:19+00:00",
       "content_chars": 8266,
       "consecutive_failures": 0,
       "degraded": false,
@@ -30,7 +30,7 @@
       "open_issue": 2
     },
     "ircc_high_wage": {
-      "last_checked": "2026-12-13T05:08:55+00:00",
+      "last_checked": "2026-12-13T08:59:19+00:00",
       "content_chars": 10615,
       "consecutive_failures": 0,
       "degraded": false,
@@ -39,14 +39,14 @@
       "open_issue": 3
     },
     "germany_chancenkarte": {
-      "last_checked": "2026-12-13T05:08:56+00:00",
+      "last_checked": "2026-12-13T08:59:20+00:00",
       "content_chars": 93,
-      "consecutive_failures": 12,
+      "consecutive_failures": 13,
       "degraded": true,
       "last_error": "normalized content too small: 93 chars（JS 渲染或页面结构变化）"
     },
     "ircc_crs_criteria": {
-      "last_checked": "2026-12-13T05:08:54+00:00",
+      "last_checked": "2026-12-13T08:59:19+00:00",
       "content_chars": 13218,
       "consecutive_failures": 0,
       "degraded": false,
@@ -55,5 +55,5 @@
       "open_issue": 4
     }
   },
-  "last_run": "2026-12-13T05:08:56+00:00"
+  "last_run": "2026-12-13T08:59:21+00:00"
 }
