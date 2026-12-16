@@ -4,7 +4,7 @@
     "ircc_ee_rounds": {
       "consecutive_failures": 0,
       "last_error": "ConnectionError: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))",
-      "last_checked": "2026-12-15T15:16:45+00:00",
+      "last_checked": "2026-12-16T06:26:06+00:00",
       "content_chars": 3496,
       "degraded": false,
       "last_hash": "sha256:869c1943ccf4f789a5c3460731d9a9410c21ace24fd9fe5ce98a0c54e4d4a8a8",
@@ -12,16 +12,16 @@
       "open_issue": 5
     },
     "isa_japan": {
-      "last_checked": "2026-12-15T15:16:46+00:00",
-      "content_chars": 2920,
+      "last_checked": "2026-12-16T06:26:06+00:00",
+      "content_chars": 2930,
       "consecutive_failures": 0,
       "degraded": false,
-      "last_hash": "sha256:b3e46ab4f3d7a467a7f7cef657e38dc721118f4025a05d30d00e3eacac42a841",
-      "last_snapshot": "sentinel/snapshots/isa_japan/2026-12-15.txt",
+      "last_hash": "sha256:6fe6cd4b6e6454ed5aaea4e6b253f5e38f83520db4c73076a6028ede8988901e",
+      "last_snapshot": "sentinel/snapshots/isa_japan/2026-12-16.txt",
       "open_issue": 1
     },
     "ircc_changes": {
-      "last_checked": "2026-12-15T15:16:45+00:00",
+      "last_checked": "2026-12-16T06:26:06+00:00",
       "content_chars": 8266,
       "consecutive_failures": 0,
       "degraded": false,
@@ -46,7 +46,7 @@
       "last_error": "normalized content too small: 93 chars（JS 渲染或页面结构变化）"
     },
     "ircc_crs_criteria": {
-      "last_checked": "2026-12-15T15:16:46+00:00",
+      "last_checked": "2026-12-16T06:26:06+00:00",
       "content_chars": 13218,
       "consecutive_failures": 0,
       "degraded": false,
@@ -55,5 +55,5 @@
       "open_issue": 4
     }
   },
-  "last_run": "2026-12-15T15:16:47+00:00"
+  "last_run": "2026-12-16T06:26:12+00:00"
 }
