@@ -4,7 +4,7 @@
     "ircc_ee_rounds": {
       "consecutive_failures": 0,
       "last_error": "ConnectionError: ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))",
-      "last_checked": "2026-12-19T23:44:07+00:00",
+      "last_checked": "2026-12-20T17:39:48+00:00",
       "content_chars": 3452,
       "degraded": false,
       "last_hash": "sha256:def0ae0e5691aa3b2eb830f336600c5a21b93224303fb3a42674a4d3504d281f",
@@ -12,7 +12,7 @@
       "open_issue": 5
     },
     "isa_japan": {
-      "last_checked": "2026-12-19T23:44:08+00:00",
+      "last_checked": "2026-12-20T17:39:48+00:00",
       "content_chars": 2893,
       "consecutive_failures": 0,
       "degraded": false,
@@ -21,7 +21,7 @@
       "open_issue": 1
     },
     "ircc_changes": {
-      "last_checked": "2026-12-19T23:44:08+00:00",
+      "last_checked": "2026-12-20T17:39:48+00:00",
       "content_chars": 8266,
       "consecutive_failures": 0,
       "degraded": false,
@@ -30,7 +30,7 @@
       "open_issue": 2
     },
     "ircc_high_wage": {
-      "last_checked": "2026-12-13T08:59:19+00:00",
+      "last_checked": "2026-12-20T17:39:48+00:00",
       "content_chars": 10615,
       "consecutive_failures": 0,
       "degraded": false,
@@ -39,14 +39,15 @@
       "open_issue": 3
     },
     "germany_chancenkarte": {
-      "last_checked": "2026-12-13T08:59:20+00:00",
+      "last_checked": "2026-12-20T17:39:50+00:00",
       "content_chars": 93,
-      "consecutive_failures": 13,
+      "consecutive_failures": 14,
       "degraded": true,
-      "last_error": "normalized content too small: 93 chars（JS 渲染或页面结构变化）"
+      "last_error": "normalized content too small: 93 chars（JS 渲染或页面结构变化）",
+      "open_issue": 6
     },
     "ircc_crs_criteria": {
-      "last_checked": "2026-12-19T23:44:08+00:00",
+      "last_checked": "2026-12-20T17:39:48+00:00",
       "content_chars": 13218,
       "consecutive_failures": 0,
       "degraded": false,
@@ -55,5 +56,5 @@
       "open_issue": 4
     }
   },
-  "last_run": "2026-12-19T23:44:09+00:00"
+  "last_run": "2026-12-20T17:39:55+00:00"
 }
